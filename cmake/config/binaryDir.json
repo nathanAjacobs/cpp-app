@@ -1,0 +1,13 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "config-binaryDir",
+            "hidden": true,
+            "binaryDir": "${sourceDir}/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/install/${presetName}/installed"
+            }
+        }
+    ]
+}
