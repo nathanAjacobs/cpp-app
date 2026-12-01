@@ -1,0 +1,12 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "target-x64-windows",
+            "hidden": true,
+            "cacheVariables": {
+                "VCPKG_HOST_TRIPLET": "x64-windows"
+            }
+        }
+    ]
+}

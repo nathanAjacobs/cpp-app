@@ -1,0 +1,8 @@
+{
+    "name": "cpp-app",
+    "version": "2026.11.30",
+    "port-version": 1,
+    "description": "A C++ application using vcpkg for dependency management",
+    "homepage": "https://github.com/nathanAjacobs/cpp-app",
+    "dependencies": []
+}
