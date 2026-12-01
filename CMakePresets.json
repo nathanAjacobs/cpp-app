@@ -1,6 +1,7 @@
 {
     "version": 8,
     "include": [
-        "./cmake/platform/windows.json"
+        "./cmake/platform/windows.json",
+        "./cmake/platform/linux.json"
     ]
 }
